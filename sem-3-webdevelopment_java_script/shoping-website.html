@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let productID = parseInt(prompt("productID"));
+        const productname = prompt("productname");
+        let price = parseInt(prompt("price"));
+        let quantity = parseInt(prompt("quantity"));
+        class product {
+            totalprice() {
+                console.log("total price is ", price * quantity);
+            }
+            updateprice() {
+                let newprice = parseInt(prompt("enter new price"));
+                this.price = newprice;
+                console.log("new price is", price);
+            }
+            display() {
+                console.log("product ID is ", productID);
+                console.log("product name is ", productname);
+                console.log("product price is ", price, "$");
+                console.log("quanity is ", quantity);
+            }
+        }
+        let p1 = new product(productID, productname, price, quantity);
+    </script>
+    <input type="button" onclick="p1.display()" placeholder="display" value="display product" />
+    <input type="button" onclick="p1.totalprice()" placeholder="display" value="total price" />
+    <input type="button" onclick="p1.updateprice()" placeholder="display" value="update price" />
+</body>
+
+</html>
