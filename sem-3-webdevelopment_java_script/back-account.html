@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const name = prompt("enter your name")
+      let balance = parseInt(prompt("what is ur balace "))
+      let number = parseInt(prompt("what is your bank number"))
+      class backaccount {
+        enterdeposit() {
+          let total_balance = parseInt(document.getElementById("desposit").value) + balance;
+          alert("your total balance  is " + total_balance);
+        }
+        withdraw(){
+          let wt = parseInt(document.getElementById("with-draw").value) ;
+         
+            if(wt> balance){
+                alert("you are withdrawing more that in your account please try again")
+            }
+            else{
+                alert("done")
+            }
+        }
+      }
+      let p1 = new backaccount();
+    </script>
+    <p>Enter deposit:</p>
+    <input type="number" id="desposit" />
+    <button type="button" onclick="p1.enterdeposit()">Enter</button>
+
+    <p>enter withdraw amount:</p>
+    <input type="number" id="with-draw" />
+    <button type="button" onclick="p1.withdraw()">Enter</button>
+  </body>
+</html>
